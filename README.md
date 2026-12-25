@@ -7,7 +7,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 > **Exchange Skills. Grow Together.** A modern, fully functional peer-to-peer skill exchange platform where users can teach what they know and learn what they love—no money involved.
-
+ 
 ![SkillSwap Preview](https://via.placeholder.com/1200x600/0f172a/6366f1?text=SkillSwap+Platform+Preview)
 
 ## ✨ Features
