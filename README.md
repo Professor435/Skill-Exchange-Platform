@@ -10,7 +10,7 @@
   
 ![SkillSwap Preview](https://via.placeholder.com/1200x600/0f172a/6366f1?text=SkillSwap+Platform+Preview)
 
-## ✨ Features
+## ✨ Features 
 
 ### Core Functionality
 - **🔐 User Authentication** - Secure login/register system with session management
